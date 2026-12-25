@@ -1,0 +1,4 @@
+time_namelookup: 0.062517
+time_connect: 0.121075
+time_appconnect: 0.388188
+time_total: 0.456885
