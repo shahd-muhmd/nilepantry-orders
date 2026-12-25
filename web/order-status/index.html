@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order NP-MAA-29874 status | NilePantry</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header>
+    <div class="wrap bar">
+      <span class="logo">NilePantry</span>
+      <nav aria-label="Main">
+        <ul><li><a href="#help">Help</a></li><li><a href="#main">My orders</a></li></ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="card summary" aria-labelledby="order-title">
+      <h1 id="order-title">Order NP-MAA-29874</h1>
+      <p class="status">Out for delivery</p>
+      <p>Arriving at about <time>19:15</time></p>
+    </section>
+
+    <div class="primary">
+      <section class="card" aria-labelledby="progress-title">
+        <h2 id="progress-title">Order progress</h2>
+        <ol class="steps">
+          <li class="done"><span>Order placed</span> <span class="when"><time>18:42</time> Done</span></li>
+          <li class="done"><span>Confirmed by the store</span> <span class="when"><time>18:44</time> Done</span></li>
+          <li class="done"><span>Being packed</span> <span class="when"><time>18:47</time> Done</span></li>
+          <li class="done"><span>Out for delivery</span> <span class="when"><time>18:58</time> Done</span></li>
+          <li class="todo"><span>Delivered</span> <span class="when">Not yet</span></li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <table>
+          <caption>Your items (6)</caption>
+          <thead><tr><th scope="col">Item</th><th scope="col">Qty</th><th scope="col">Total (EGP)</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Full-cream milk 1 L</th><td>2</td><td>84.00</td></tr>
+            <tr><th scope="row">Baladi bread pack of 10</th><td>1</td><td>15.00</td></tr>
+            <tr><th scope="row">White eggs tray of 30</th><td>1</td><td>210.00</td></tr>
+            <tr><th scope="row">Tomatoes 1 kg</th><td>2</td><td>50.00</td></tr>
+            <tr><th scope="row">Basmati rice 1 kg</th><td>1</td><td>95.00</td></tr>
+            <tr><th scope="row">Roumy cheese 250 g</th><td>1</td><td>120.00</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row" colspan="2">Subtotal</th><td>574.00 EGP</td></tr>
+            <tr><th scope="row" colspan="2">Delivery fee</th><td>20.00 EGP</td></tr>
+            <tr><th scope="row" colspan="2">Discount (WELCOME30)</th><td>−30.00 EGP</td></tr>
+            <tr class="total"><th scope="row" colspan="2">Total</th><td>564.00 EGP</td></tr>
+          </tfoot>
+        </table>
+      </section>
+    </div>
+
+    <div class="secondary">
+      <section class="card" aria-labelledby="delivery-title">
+        <h2 id="delivery-title">Delivery details</h2>
+        <dl>
+          <dt>From</dt><dd>NilePantry Maadi, Road 9, Maadi, Cairo</dd>
+          <dt>To</dt><dd>Degla, Maadi</dd>
+          <dt>Rider</dt><dd>Ahmed (motorbike)</dd>
+          <dt>Payment</dt><dd>Cash on delivery</dd>
+        </dl>
+      </section>
+
+      <section class="card" id="help" aria-labelledby="help-title">
+        <h2 id="help-title">Need help with this order?</h2>
+        <form action="#">
+          <label for="order">Order number</label>
+          <input id="order" name="order" type="text" value="NP-MAA-29874" required>
+          <label for="mobile">Mobile number</label>
+          <input id="mobile" name="mobile" type="tel" autocomplete="tel" required>
+          <label for="reason">Reason</label>
+          <select id="reason" name="reason">
+            <option>Missing item</option>
+            <option>Wrong item</option>
+            <option>Late delivery</option>
+            <option>Payment question</option>
+            <option>Other</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 NilePantry. <a href="mailto:help@nilepantry.example">help@nilepantry.example</a>. Every day, 08:00 - 24:00.</p>
+  </footer>
+</body>
+</html>
