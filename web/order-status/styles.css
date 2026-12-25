@@ -1,0 +1,69 @@
+/* Colours from brand_notes.md */
+:root {
+  --green: #1b5e20; --leaf: #f1f8e9; --ink: #1f2933;
+  --white: #fff; --yellow: #f9a825; --orange: #ff9800;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--leaf); color: var(--ink);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.wrap { max-width: 68.75rem; margin: 0 auto; padding: 1rem; }
+
+.skip { position: absolute; left: 0.5rem; top: -10rem; background: var(--white); color: var(--ink); padding: 0.5rem 1rem; }
+.skip:focus { top: 0.5rem; }
+a { color: var(--green); }
+a:focus-visible, input:focus-visible, select:focus-visible,
+textarea:focus-visible, button:focus-visible {
+  outline: 0.1875rem solid var(--ink); outline-offset: 0.125rem;
+}
+
+header { background: var(--green); color: var(--white); }
+.bar, nav ul { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; }
+.bar { justify-content: space-between; }
+nav ul { margin: 0; padding: 0; list-style: none; }
+header a { color: var(--white); display: inline-block; padding: 0.25rem 0; }
+header a:focus-visible { outline-color: var(--yellow); }
+.logo { font-weight: 700; font-size: 1.25rem; }
+
+/* Mobile first: one column */
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.primary, .secondary { display: grid; gap: 1rem; align-content: start; }
+.card { background: var(--white); padding: 1rem; border-radius: 0.5rem; box-shadow: 0 0.125rem 0.5rem rgb(31 41 51 / 0.12); }
+h1 { margin: 0; font-size: 1.25rem; }
+h2, caption { margin: 0 0 0.75rem; font-size: 1.125rem; font-weight: 700; text-align: left; }
+.summary p { margin: 0.5rem 0 0; }
+/* Marketing orange kept as an accent bar; the words are Ink on yellow */
+.summary .status {
+  display: inline-block; padding: 0.25rem 0.75rem; background: var(--yellow);
+  border-left: 0.5rem solid var(--orange); font-size: 1.75rem; font-weight: 700;
+}
+
+.steps { margin: 0; padding-left: 1.5rem; }
+.steps li { padding: 0.25rem 0; }
+.steps .when { display: block; font-size: 0.875rem; }
+.done::marker { color: var(--green); font-weight: 700; }
+.done .when::before { content: "● " / ""; color: var(--green); }
+.todo .when::before { content: "○ " / ""; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.5rem 0.25rem; border-bottom: 1px solid #cfd8dc; text-align: right; vertical-align: top; }
+th:first-child { text-align: left; }
+th[scope="row"] { font-weight: 400; }
+.total th, .total td { font-weight: 700; }
+
+dl { margin: 0; }
+dt { font-weight: 700; }
+dd { margin: 0 0 0.5rem; }
+
+label { display: block; margin-top: 0.75rem; font-weight: 700; }
+input, select, textarea, button { width: 100%; font: inherit; padding: 0.5rem; border-radius: 0.25rem; }
+input, select, textarea { border: 1px solid #52606d; background: var(--white); color: var(--ink); }
+button { margin-top: 1rem; background: var(--green); color: var(--white); border: 0; font-weight: 700; cursor: pointer; }
+footer a { overflow-wrap: anywhere; }
+
+@media (min-width: 48rem) {
+  main { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+  .summary { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; }
+  .summary p { margin: 0; }
+}
