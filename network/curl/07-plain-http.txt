@@ -1,0 +1,29 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><link rel=icon href=data:,><meta name=viewport content="width=device-width,initial-scale=1"><title>Example Domain</title><style>html{color-scheme:light dark;background:light-dark(#eee,#222)}body{font:16px/1.6 system-ui,sans-serif;max-width:26em;margin:auto;padding:25vh 2em 2em;text-align:center}</style></head><body><p>This domain is for use in documentation examples without needing permission. This is not a service; avoid relying on it for testing and monitoring purposes.</p><script src=/s.js></script></body></html>
+* Host example.com:80 was resolved.
+* IPv6: 2606:4700:10::6814:179a, 2606:4700:10::ac42:93f3
+* IPv4: 104.20.23.154, 172.66.147.243
+*   Trying [2606:4700:10::6814:179a]:80...
+* Connected to example.com (2606:4700:10::6814:179a) port 80
+* using HTTP/1.x
+> GET / HTTP/1.1
+> Host: example.com
+> User-Agent: curl/8.15.0
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 200 OK
+< Date: Fri, 25 Dec 2026 00:37:24 GMT
+< Content-Type: text/html; charset=utf-8
+< Transfer-Encoding: chunked
+< Connection: keep-alive
+< Server: cloudflare
+< Last-Modified: Wed, 23 Dec 2026 16:49:07 GMT
+< Allow: GET, HEAD
+< Accept-Ranges: bytes
+< Age: 7470
+< cf-cache-status: HIT
+< CF-RAY: a6f3c6eb2948762f-MRS
+< alt-svc: h3=":443"; ma=86400
+< 
+{ [589 bytes data]
+* Connection #0 to host example.com left intact
